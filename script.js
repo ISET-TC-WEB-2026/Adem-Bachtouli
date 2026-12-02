@@ -6,7 +6,7 @@ window.addEventListener("DOMContentLoaded", function () {
         accueil.prepend(msg);
     }
 
-    // Enregistrer les produits ajoutés depuis le catalogue.
+
     const panier = JSON.parse(localStorage.getItem("panierTeaHouse")) || [];
     const cartes = document.querySelectorAll(".liste-produits .carte");
 
